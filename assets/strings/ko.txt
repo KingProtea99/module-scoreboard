@@ -1,0 +1,4 @@
+# Scoreboard module text (Korean).
+@format strings 1
+scoreboard.title = 결과
+scoreboard.star = 이번 매치의 스타

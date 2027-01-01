@@ -1,0 +1,21 @@
+# Example stats: copy to your project's assets/score/ and edit. (Kept under docs/ so a game does not read it by itself.)
+@format score 1
+
+stat knockout
+  title Knockouts
+  points 100
+  award Striker
+
+stat assist
+  title Assists
+  points 40
+  award Best helper
+
+stat fall
+  title Falls
+  awardLeast Untouched
+
+stat rescue
+  title Rescues
+  points 60
+  award Guardian

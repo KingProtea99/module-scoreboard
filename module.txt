@@ -1,0 +1,14 @@
+# MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
+@format module 1
+name scoreboard
+version 0.1.0
+engine 0.9.74
+title Scoreboard
+summary Points, combos, ranking and end-of-match awards for every player
+category match
+features Stats and awards written as text | Combo multiplier | Ranking with ties | Results screen
+summary.ko 점수, 콤보, 순위, 매치 종료 시상
+features.ko 글로 쓰는 항목과 상 | 콤보 배율 | 동점 처리 순위 | 결과 화면
+tags multiplayer score results mvp ui
+icon gameplay
+requires sim 0.1

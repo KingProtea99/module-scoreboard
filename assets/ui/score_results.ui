@@ -1,0 +1,79 @@
+# MealKit UI (hand-written): the ranking and the awards at the end of a match (scoreboard module).
+#   use score_results modules/scoreboard/ui/score_results.ui
+# View model: scoreboard::ResultsVm (modules/scoreboard/view/ScoreView.h).
+@format ui 1
+board score_results 1920 1080
+  frame window
+    pos 560 140
+    size 800 hug
+    constraints center center
+    visible open
+    layout column
+    gap 16
+    padding 28 32
+    fill #000000D8
+    radius 16
+    text title
+      size fill hug
+      key scoreboard.title
+      fontSize 40
+      color #FFFFFF
+    end
+    frame rows
+      size fill hug
+      layout column
+      gap 6
+      list rows
+      frame row
+        size fill 52
+        layout row
+        align center
+        gap 16
+        padding 0 16
+        fill #FFFFFF14
+        radius 10
+        text place
+          content {place}
+          fontSize 24
+          color #FFFFFFB0
+          when {first} color #FFD27A
+        end
+        text name
+          size fill hug
+          content {name}
+          fontSize 24
+          color #FFFFFF
+        end
+        text score
+          content {score}
+          fontSize 26
+          color #FFD27A
+        end
+      end
+    end
+    frame awards
+      size fill hug
+      layout column
+      gap 4
+      list awards
+      frame award
+        size fill 40
+        layout row
+        align center
+        gap 16
+        padding 0 16
+        text what
+          size fill hug
+          content {title}
+          fontSize 22
+          color #9ED8FF
+        end
+        text who
+          content {name}
+          fontSize 22
+          color #FFFFFF
+        end
+      end
+    end
+  end
+end
